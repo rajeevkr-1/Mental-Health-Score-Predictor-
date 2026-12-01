@@ -1,0 +1,22 @@
+# Data manipulation
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine learning and preprocessing
+scikit-learn
+
+# Model evaluation and statistical analysis
+scipy
+statsmodels
+
+# Save and load trained models
+joblib
+
+
+
+# Optional: interactive visualizations
+plotly
